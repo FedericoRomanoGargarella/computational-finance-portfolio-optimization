@@ -1,0 +1,6 @@
+Portfolio,AlphaTech,BetaRetail,GammaHealth,DeltaEnergy,SafeUtilities,binding_lower_0,binding_upper_0.50,near_binding_within_0.01,Binding constraints
+Equal weight,0.2,0.2,0.2,0.2,0.2,—,—,—,No binding constraint
+MinVar Sample,0.009960139699199734,0.049252250682724416,0.39823657150444003,0.04255103811363589,0.5,—,SafeUtilities,AlphaTech≈0,upper: SafeUtilities; near: AlphaTech≈0
+MinVar CAPM,0.0,0.08268516204031894,0.39366877924495375,0.02364605871472744,0.5,AlphaTech,SafeUtilities,—,lower: AlphaTech; upper: SafeUtilities
+MaxSharpe Sample,0.3675847867860149,0.30742337900513,0.013619958000563958,0.0,0.31137187620829126,DeltaEnergy,—,—,lower: DeltaEnergy
+MaxSharpe CAPM,0.36212828250649504,0.3212422001895538,0.03781531165180994,0.0,0.2788142056521414,DeltaEnergy,—,—,lower: DeltaEnergy

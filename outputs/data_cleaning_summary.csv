@@ -1,0 +1,10 @@
+item,value
+raw_rows,523
+raw_start_date,2024-01-02
+raw_end_date,2025-12-31
+duplicated_dates_before_cleaning,1
+missing_values_before_cleaning,Date: 0; RF_annual_pct: 0; MKT_Index: 0; AlphaTech: 1; BetaRetail: 0; GammaHealth: 0; DeltaEnergy: 1; SafeUtilities: 0
+rows_after_cleaning,522
+missing_values_after_cleaning,Date: 0; RF_annual_pct: 0; MKT_Index: 0; AlphaTech: 0; BetaRetail: 0; GammaHealth: 0; DeltaEnergy: 0; SafeUtilities: 0
+cleaning_choice,Dropped duplicated dates keeping the first observation; linearly interpolated isolated missing price observations; no risk-free values were missing.
+interpolation_impact_note,"Only two isolated single-day price observations were interpolated, so the impact on estimated means, covariances, and CAPM inputs is negligible relative to the full sample."

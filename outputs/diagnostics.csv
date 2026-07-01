@@ -1,0 +1,16 @@
+item,value
+cleaned_price_rows,522
+total_return_observations,521
+in_sample_return_observations,389
+out_of_sample_return_observations,132
+first_in_sample_return_date,2024-01-03
+last_in_sample_return_date,2025-06-30
+first_out_sample_return_date,2025-07-01
+last_out_sample_return_date,2025-12-31
+market_excess_variance_daily_in_sample,0.00011250648795246714
+frobenius_norm_CAPM_minus_sample_cov,5.0202845945679945e-05
+mean_abs_CAPM_minus_sample_cov,6.164814225263669e-06
+max_abs_CAPM_minus_sample_cov,2.989467826069824e-05
+max_abs_off_diagonal_CAPM_minus_sample_cov,2.989467826069824e-05
+L1_weight_difference_MinVar_CAPM_vs_Sample,0.06686582271518898
+L1_weight_difference_MaxSharpe_CAPM_vs_Sample,0.07602834967133953
